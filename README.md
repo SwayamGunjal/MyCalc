@@ -58,11 +58,6 @@ calculator/
 
 ---
 
-## 📜 License
-This project is open-source and available under the **MIT License**.
-
----
-
 ## 👨‍💻 Author
 **Swayam Gunjal**  
 📧 [Email Me](mailto:swayamgunjal.it.nbnistic@gmail.com)  
